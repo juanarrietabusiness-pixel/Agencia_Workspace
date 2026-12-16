@@ -61,7 +61,7 @@ Con `SMARTLINKS_BASE_URL="https://usuario.github.io/repo"` además escribe los
 | Juancito Ads | `juancitoads.com/juancito-ads` | ⚠️ Publicada, pero **se solapa con `juancitoads.com/smartlink`** — la web tiene su propio link-in-bio de la agencia. Falta decidir cuál sobrevive |
 | Ingeniería KMT | `juancitoads.com/ingenieria-kmt` | ✅ Publicada — identidad confirmada (brand book 2026-09-04) · ⏳ sin logo todavía, va con monograma |
 | COMUNIDAD | `juancitoads.com/comunidad` | ✅ Publicada — logo real · web de la plataforma + Instagram + correo (la marca no tiene WhatsApp) |
-| Fotosonido | — | ⏸️ Sin ADN, no se publica |
+| MIDA PTY (antes Fotosonido) | — | ⏸️ ADN base listo (2026-12-16), landing aún no pedida |
 
 Lo que falta de cada cliente (logo real, links de catálogo propios, ficha de Google
 Maps) está anotado como comentario en su `.yml`.

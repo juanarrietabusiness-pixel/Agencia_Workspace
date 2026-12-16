@@ -64,7 +64,7 @@ agent/
 | Baby Caleb | `baby_caleb.yml` | IG + FB + Meta Ads + ideas + WA CTAs | MOCK IG y Ads |
 | 57DMC | `57dmc.yml` | IG + YouTube + Spotify + ideas | MOCK todo (artista) |
 | Feria del Lente | `feria_del_lente.yml` | IG + TikTok + ideas + **dual_voice_split** + WA CTAs 3 sucursales | MOCK IG |
-| Fotosonido | `fotosonido.yml` | — | **INACTIVO** (ADN vacío) |
+| MIDA PTY (antes Fotosonido) | `mida_pty.yml` | — | **INACTIVO** (ADN base listo 2026-12-16, falta activarlo) |
 | Juancito Ads | `juancito_ads.yml` | IG + **web_seo_audit** + ideas + WA CTAs | MOCK IG, web real |
 | COMUNIDAD | `comunidad.yml` | IG + **web_seo_audit** + ideas (sin WhatsApp de marca) | MOCK IG, web real |
 

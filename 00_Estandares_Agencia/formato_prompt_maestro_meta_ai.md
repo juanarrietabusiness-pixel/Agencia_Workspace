@@ -420,9 +420,9 @@ esta estructura** — la referencia. Hoy existen:
 - `Feria del lente/` — semana, con dos registros que no se mezclan nunca
 
 Pendientes, y por qué: `57Dmc/` ya tiene paleta y tipografía confirmadas por
-el cliente (ADN 2026-09) y su archivo está por construir. `Fotosonido/` tiene
-el ADN sin extraer: su archivo se escribiría inventando la identidad, así que
-no se escribe: se pide el dato.
+el cliente (ADN 2026-09) y su archivo está por construir. `MIDA PTY/` (antes
+Fotosonido) ya tiene ADN base desde el 2026-12-16, pero le falta la tipografía:
+su archivo no se escribe hasta tenerla.
 
 Para un cliente nuevo se copia el de la marca más parecida y se cambian los
 valores, nunca la estructura.

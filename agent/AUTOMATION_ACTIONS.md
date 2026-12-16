@@ -6,7 +6,7 @@
 
 Léelo (y ejecuta lo que corresponda) cuando el humano diga cualquiera de estas cosas:
 
-- "Añade un cliente nuevo al agente" · "Automatiza X cliente" · "Activa Fotosonido"
+- "Añade un cliente nuevo al agente" · "Automatiza X cliente" · "Activa MIDA PTY"
 - "Cambia el correo diario de X" · "Cambia los colores de X" · "Cambia las capabilities de X"
 - "Añade [subreddit / plataforma / capability] a X"
 - "Desactiva X del agente" · "Pausa el envío diario de X"

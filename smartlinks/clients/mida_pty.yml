@@ -1,0 +1,13 @@
+# MIDA PTY — SIN SmartLink todavía. Antes se llamaba Fotosonido (cambio de nombre 2026-12-16).
+# El ADN base ya existe (MIDA PTY/01_ADN_y_Memoria/, onboarding 2026-12-16), pero la landing
+# no se ha pedido. Para publicarla: completar theme + buttons desde el ADN, poner enabled: true
+# y hacer el paso de _redirects en el repo de la web (§5 del runbook).
+
+id: mida_pty
+folder: "MIDA PTY"
+slug: mida-pty
+enabled: false
+disabledReason: "Landing aún no pedida — ADN base listo desde 2026-12-16."
+name: "MIDA PTY"
+tagline: "Tienda online con envíos a todo Panamá."
+description: "Landing no publicada."
