@@ -18,7 +18,7 @@ Agencia_Workspace/
 ├── Baby Caleb/
 ├── Feria del lente/
 ├── Comunidad/
-├── Fotosonido/
+├── MIDA PTY/                        <- antes Fotosonido
 └── Juancito Ads/
 ```
 

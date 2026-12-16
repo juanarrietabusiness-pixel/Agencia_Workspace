@@ -1,0 +1,16 @@
+# MIDA PTY — tienda 100% online de productos varios (fuerte en ropa interior y fajas de mujer),
+# envíos a todo Panamá. Antes se llamaba Fotosonido (cambio de nombre 2026-12-16).
+# ADN base desde el onboarding del 2026-12-16 (MIDA PTY/01_ADN_y_Memoria/).
+# Sigue inactivo: activarlo es una decisión aparte del humano (capabilities, secrets de IG).
+
+id: mida_pty
+folder: "MIDA PTY"
+clientName: "MIDA PTY"
+active: false
+skipReason: "Pendiente de activar — ADN base listo (2026-12-16); falta decidir capabilities y secrets."
+recipientEmails:
+  - abrinay1997@gmail.com
+  - juanarrietabusiness@gmail.com
+
+sources: {}
+capabilities: []
